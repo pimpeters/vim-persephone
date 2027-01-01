@@ -43,9 +43,9 @@ hi Folded              ctermfg=3     ctermbg=0
 hi Directory           ctermfg=12
 hi Title               ctermfg=3     cterm=bold
 hi ErrorMsg            ctermfg=15    ctermbg=1
-hi DiffDelete          ctermfg=1
-hi DiffAdd             ctermfg=2
-hi DiffChange          ctermfg=3
+hi DiffDelete          ctermfg=1     ctermbg=NONE  cterm=NONE
+hi DiffAdd             ctermfg=2     ctermbg=NONE  cterm=NONE
+hi DiffChange          ctermfg=3     ctermbg=NONE  cterm=NONE
 hi DiffText            ctermfg=0     ctermbg=11    cterm=bold
 hi User1               ctermfg=15    ctermbg=5
 hi User2               ctermfg=15    ctermbg=8
