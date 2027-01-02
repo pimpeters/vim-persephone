@@ -13,6 +13,12 @@ endif
 
 let colors_name="persephone"
 
+" This scheme only defines cterm colors, so it needs the terminal palette.
+" Neovim 0.10+ enables termguicolors by itself on truecolor terminals.
+if exists("+termguicolors")
+  set notermguicolors
+endif
+
 hi Cursor              ctermfg=7     ctermbg=1
 hi CursorLine          ctermbg=0     cterm=NONE
 hi MatchParen          ctermfg=7     ctermbg=NONE  cterm=underline
