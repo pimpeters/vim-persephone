@@ -77,7 +77,10 @@ hi Delimiter       ctermfg=7
 hi Comment         ctermfg=8
 hi Underlined      ctermfg=4   cterm=underline
 hi Type            ctermfg=7
-hi @variable       ctermfg=11
+" Treesitter group, Vim does not allow "@" in group names (W18).
+if has("nvim")
+  hi @variable       ctermfg=11
+endif
 hi String          ctermfg=14
 hi Keyword         ctermfg=10
 hi Todo            ctermfg=15  ctermbg=NONE     cterm=bold,underline
